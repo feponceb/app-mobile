@@ -1,5 +1,5 @@
 package com.example.myapplication.navigation
-
+git
 sealed class Route(val path: String){
     data object Home: Route("home")
     data object Login: Route("login")
